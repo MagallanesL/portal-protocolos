@@ -1,0 +1,135 @@
+[
+  {
+    "id": "administracion-de-guardia-y-consultorios-externos",
+    "titulo": "Administración de guardia y consultorios externos",
+    "servicio": "Administración",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Administración de Guardia y consultorios Externos.pdf"
+  },
+  {
+    "id": "bioingenieria",
+    "titulo": "Bioingeniería",
+    "servicio": "Bioingeniería",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO BIOINGENIERÍA.pdf"
+  },
+  {
+    "id": "comite-de-capacitacion-y-docencia-cdi",
+    "titulo": "Comité de Capacitación y Docencia (CDI)",
+    "servicio": "Capacitación y Docencia",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Comité_de_Capacitación_y_Docencia (CDI).pdf"
+  },
+  {
+    "id": "diabetes-gestacional-y-ecg",
+    "titulo": "Diabetes gestacional y ECG",
+    "servicio": "Diabetes gestacional y ECG",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Diabetes_Gestacional_y_ECG.pdf"
+  },
+  {
+    "id": "enfermeria-en-consultorios-externos",
+    "titulo": "Enfermería en consultorios externos",
+    "servicio": "Enfermería",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Enf_Consultorios_Externos.pdf"
+  },
+  {
+    "id": "esterilizacion",
+    "titulo": "Esterilización",
+    "servicio": "Esterilización",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO_ ESTERILIZACION.pdf"
+  },
+  {
+    "id": "farmacia",
+    "titulo": "Farmacia",
+    "servicio": "Farmacia",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Farmacia.pdf"
+  },
+  {
+    "id": "fonoaudiologia-en-neonatologia",
+    "titulo": "Fonoaudiología en Neonatología",
+    "servicio": "Fonoaudiología",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO FONOAUDIOLÓGIA NEONATOLOGÍA.pdf"
+  },
+  {
+    "id": "hemoterapia-plan-de-trabajo",
+    "titulo": "Hemoterapia: plan de trabajo",
+    "servicio": "Hemoterapia",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/Plan de trabajo de Hemoterapia.pdf"
+  },
+  {
+    "id": "laboratorio",
+    "titulo": "Laboratorio",
+    "servicio": "Laboratorio",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO LABORATORIO.pdf"
+  },
+  {
+    "id": "mamografia",
+    "titulo": "Mamografía",
+    "servicio": "Mamografía",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO MAMOGRAFIA.pdf"
+  },
+  {
+    "id": "nutricion",
+    "titulo": "Nutrición",
+    "servicio": "Nutrición",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO NUTRICION.pdf"
+  },
+  {
+    "id": "obstetricia",
+    "titulo": "Obstetricia",
+    "servicio": "Obstetricia",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Obstetricia.pdf"
+  },
+  {
+    "id": "salud-mental-perinatal",
+    "titulo": "Salud mental perinatal",
+    "servicio": "Salud mental perinatal",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO_ SALUD MENTAL PERINATAL.pdf"
+  },
+  {
+    "id": "seguridad-y-vigilancia",
+    "titulo": "Seguridad y vigilancia",
+    "servicio": "Seguridad y vigilancia",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO SEGURIDAD Y VIGILANCIA.pdf"
+  },
+  {
+    "id": "servicio-de-informatica",
+    "titulo": "Servicio de Informática",
+    "servicio": "Informática",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO SERVICIO DE INFORMÁTICA.pdf"
+  },
+  {
+    "id": "servicio-social",
+    "titulo": "Servicio social",
+    "servicio": "Servicio social",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Servicio social.pdf"
+  },
+  {
+    "id": "tocoginecologia",
+    "titulo": "Tocoginecología",
+    "servicio": "Tocoginecología",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Tocoginecologia.pdf"
+  },
+  {
+    "id": "vacunatorio",
+    "titulo": "Vacunatorio",
+    "servicio": "Vacunatorio",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO Vacunatorio.pdf"
+  }
+]

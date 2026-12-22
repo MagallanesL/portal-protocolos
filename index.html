@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo público de protocolos de la Maternidad Provincial de Villa Mercedes.">
+  <title>Portal de Protocolos Institucionales | Maternidad Provincial</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+  <header class="masthead">
+    <div class="wrap brand">
+      <img src="./assets/logos/marca.svg" width="52" height="76" alt="">
+      <div><strong>Maternidad Provincial</strong><span>Villa Mercedes · San Luis</span></div>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="titulo">
+      <div class="wrap">
+        <h1 id="titulo">Portal de Protocolos<br class="wide"> Institucionales</h1>
+        <div class="search">
+          <label for="busqueda">Buscar protocolos</label>
+          <div class="search-field">
+            <img src="./assets/icons/buscar.svg" width="22" height="22" alt="">
+            <input id="busqueda" type="search" placeholder="Título, servicio o palabra clave" disabled>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap catalog" id="catalogo" tabindex="-1" aria-labelledby="catalogo-titulo">
+      <div class="catalog-head">
+        <h2 id="catalogo-titulo">Catálogo de protocolos</h2>
+        <p id="total" hidden></p>
+      </div>
+      <p id="estado" class="status" role="status">Cargando catálogo…</p>
+      <button id="reintentar" type="button" hidden>Reintentar</button>
+      <table id="tabla-protocolos" class="protocols" aria-labelledby="catalogo-titulo" hidden>
+        <thead>
+          <tr><th scope="col">Protocolo</th><th scope="col" class="service-column">Servicio</th><th scope="col">Archivo</th></tr>
+        </thead>
+        <tbody id="documentos"></tbody>
+      </table>
+      <noscript><p>Activá JavaScript para consultar el catálogo.</p></noscript>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>Maternidad Provincial de Villa Mercedes</strong><span>Portal de Protocolos Institucionales</span></div></footer>
+  <dialog id="visor" aria-labelledby="visor-titulo">
+    <div id="superficie">
+      <div class="viewer-head">
+        <button type="button" id="volver" autofocus>← Volver al catálogo</button>
+        <h2 id="visor-titulo"></h2>
+        <div class="viewer-actions">
+          <button type="button" id="pantalla">Pantalla completa</button>
+          <a id="descarga-visor" class="button" download>Descargar PDF</a>
+          <a id="pestana" class="button" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+        </div>
+        <p id="estado-visor" role="status"></p>
+      </div>
+      <div id="pdf" class="pdf-region" hidden></div>
+    </div>
+  </dialog>
+  <template id="fila-protocolo">
+    <tr>
+      <th scope="row">
+        <button type="button" class="protocol-title"></button>
+        <span class="mobile-service"></span>
+        <p class="description"></p>
+        <div class="metadata"><span>Actualizado <time></time></span><span class="version"></span></div>
+      </th>
+      <td class="service-column"></td>
+      <td><a class="download" download>Descargar PDF</a></td>
+    </tr>
+  </template>
+</body>
+</html>
