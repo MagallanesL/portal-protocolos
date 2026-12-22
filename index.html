@@ -29,23 +29,19 @@
         </div>
       </div>
     </section>
-    <section class="wrap catalog" id="catalogo" tabindex="-1" aria-labelledby="catalogo-titulo">
-      <div class="catalog-head">
-        <h2 id="catalogo-titulo">Catálogo de protocolos</h2>
-        <p id="total" hidden></p>
-      </div>
+    <div class="wrap catalog" id="catalogo" tabindex="-1">
       <p id="estado" class="status" role="status">Cargando catálogo…</p>
       <button id="reintentar" type="button" hidden>Reintentar</button>
-      <table id="tabla-protocolos" class="protocols" aria-labelledby="catalogo-titulo" hidden>
+      <table id="tabla-protocolos" class="protocols" aria-label="Protocolos por servicio" hidden>
         <thead>
           <tr><th scope="col">Protocolo</th><th scope="col" class="service-column">Servicio</th><th scope="col">Archivo</th></tr>
         </thead>
         <tbody id="documentos"></tbody>
       </table>
       <noscript><p>Activá JavaScript para consultar el catálogo.</p></noscript>
-    </section>
+    </div>
   </main>
-  <footer><div class="wrap"><strong>Maternidad Provincial de Villa Mercedes</strong><span>Portal de Protocolos Institucionales</span></div></footer>
+  <footer><p class="wrap">© 2026 · Todos los derechos reservados.</p></footer>
   <dialog id="visor" aria-labelledby="visor-titulo">
     <div id="superficie">
       <div class="viewer-head">

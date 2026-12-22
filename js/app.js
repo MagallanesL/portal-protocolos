@@ -4,14 +4,12 @@ const find = (id) => document.getElementById(id);
 const search = find("busqueda");
 const table = find("tabla-protocolos");
 const list = find("documentos");
-const total = find("total");
 const status = find("estado");
 const retry = find("reintentar");
 const template = find("fila-protocolo");
 const openViewer = configureViewer(find);
 const dateFormat = new Intl.DateTimeFormat("es-AR", { dateStyle: "medium", timeZone: "UTC" });
 const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-const countLabel = (count) => `${count} ${count === 1 ? "protocolo disponible" : "protocolos disponibles"}`;
 const isText = (value) => typeof value === "string" && value.trim() !== "";
 
 let catalog = [];
@@ -89,7 +87,7 @@ function render() {
   } else if (matches.length === 0) {
     status.textContent = "No hay coincidencias. Probá con otro título, servicio o palabra clave.";
   } else {
-    status.textContent = `${matches.length} de ${catalog.length} ${catalog.length === 1 ? "protocolo" : "protocolos"}`;
+    status.textContent = "";
   }
 }
 
@@ -102,8 +100,6 @@ async function loadCatalog() {
     const response = await fetch("./data/protocolos.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     catalog = parseCatalog(await response.json());
-    total.textContent = countLabel(catalog.length);
-    total.hidden = false;
     search.disabled = false;
     render();
     if (wasRetry) search.focus();
