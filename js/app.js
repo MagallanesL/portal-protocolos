@@ -31,13 +31,14 @@ function parseCatalog(payload) {
       throw new Error("El catálogo contiene una fecha inválida.");
     }
     if (typeof entry.archivo !== "string" ||
-        !/^documentos\/(?:[a-z0-9_-]+\/)+[\p{L}\p{M}0-9 ()_-]+\.pdf$/iu.test(entry.archivo)) {
+        !/^documentos\/(?:[a-z0-9_-]+\/)+[^/\\\x00-\x1f]+\.pdf$/iu.test(entry.archivo)) {
       throw new Error("El catálogo contiene una ruta PDF inválida.");
     }
 
     ids.add(entry.id);
     const index = normalize([entry.titulo, entry.servicio, entry.descripcion, ...entry.palabrasClave].join(" "));
-    return { ...entry, date, index };
+    const archivo = entry.archivo.split("/").map(encodeURIComponent).join("/");
+    return { ...entry, archivo, date, index };
   }).sort((a, b) => a.titulo.localeCompare(b.titulo, "es-AR"));
 }
 

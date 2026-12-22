@@ -1,8 +1,8 @@
 {
   "framework": null,
-  "buildCommand": "",
-  "installCommand": "",
-  "outputDirectory": ".",
+  "buildCommand": "node scripts/generar-sitio.mjs",
+  "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/",
