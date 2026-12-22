@@ -7,6 +7,13 @@
     "archivo": "documentos/protocolos/PROTOCOLO Administración de Guardia y consultorios Externos.pdf"
   },
   {
+    "id": "atencion-de-enfermeria-en-consultorios-externos",
+    "titulo": "Atención de enfermería en consultorios externos",
+    "servicio": "Enfermería",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO_ CONSULTORIOS EXTERNOS_ENF.pdf"
+  },
+  {
     "id": "bioingenieria",
     "titulo": "Bioingeniería",
     "servicio": "Bioingeniería",
@@ -21,6 +28,13 @@
     "archivo": "documentos/protocolos/PROTOCOLO Comité_de_Capacitación_y_Docencia (CDI).pdf"
   },
   {
+    "id": "departamento-de-enfermeria",
+    "titulo": "Departamento de Enfermería: organización y funcionamiento",
+    "servicio": "Enfermería",
+    "palabrasClave": [],
+    "archivo": "documentos/protocolos/PROTOCOLO _DPTO ENFERMERIA.pdf"
+  },
+  {
     "id": "diabetes-gestacional-y-ecg",
     "titulo": "Diabetes gestacional y ECG",
     "servicio": "Diabetes gestacional y ECG",
@@ -28,11 +42,31 @@
     "archivo": "documentos/protocolos/PROTOCOLO Diabetes_Gestacional_y_ECG.pdf"
   },
   {
+    "id": "direccion-administrativa",
+    "titulo": "Dirección Administrativa de la Maternidad",
+    "servicio": "Administración",
+    "palabrasClave": [
+      "autogestión",
+      "compras",
+      "estadísticas"
+    ],
+    "archivo": "documentos/protocolos/PROTOCOLO Direccion adm Maternidad.pdf"
+  },
+  {
     "id": "enfermeria-en-consultorios-externos",
     "titulo": "Enfermería en consultorios externos",
     "servicio": "Enfermería",
     "palabrasClave": [],
     "archivo": "documentos/protocolos/PROTOCOLO Enf_Consultorios_Externos.pdf"
+  },
+  {
+    "id": "enfermeria-en-neonatologia",
+    "titulo": "Enfermería en Neonatología",
+    "servicio": "Enfermería",
+    "palabrasClave": [
+      "neonatal"
+    ],
+    "archivo": "documentos/protocolos/PROTOCOLO ENF_NEONATOLOGIA.pdf"
   },
   {
     "id": "esterilizacion",
@@ -124,6 +158,16 @@
     "servicio": "Tocoginecología",
     "palabrasClave": [],
     "archivo": "documentos/protocolos/PROTOCOLO Tocoginecologia.pdf"
+  },
+  {
+    "id": "unidad-de-terapia-intensiva",
+    "titulo": "Funcionamiento de la Unidad de Terapia Intensiva (UTI)",
+    "servicio": "Unidad de Terapia Intensiva",
+    "palabrasClave": [
+      "UTI"
+    ],
+    "archivo": "documentos/protocolos/PROTOCOLO_UTI.pdf",
+    "descripcion": "Documento de trabajo para revisión institucional."
   },
   {
     "id": "vacunatorio",
